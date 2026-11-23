@@ -1,0 +1,23 @@
+TITLE: Microsoft Authenticator Setup and Troubleshooting
+TOPIC: mfa
+LAST_UPDATED: 2026-11-23
+VERSION: 1
+
+Meridian uses Microsoft Authenticator as the normal second sign-in check for Microsoft 365, MyPortal, and remote access through Cisco Secure Client. Multi-factor authentication (MFA) helps protect your account even if someone learns your password. Keep the Authenticator app on a phone you control, and never approve a request you did not start.
+
+Set up or replace your Authenticator registration as follows:
+
+1. On your iPhone or Android phone, install Microsoft Authenticator from the official Apple App Store or Google Play Store. Check that the publisher is Microsoft Corporation.
+2. On your laptop, open https://myportal.meridian.com and sign in using your Meridian work account and current sign-in method.
+3. Open Security information, choose Add sign-in method, and select Authenticator app. Follow the instructions until a QR code appears.
+4. Open Microsoft Authenticator on your phone, choose the option to add a work or school account, and scan the QR code shown on your laptop. Do not photograph or share the QR code.
+5. Return to MyPortal and complete the test approval. Confirm that the account shown in the app is your Meridian work account.
+6. Allow notifications for Authenticator and keep your phone's date and time set automatically. These settings help approval requests arrive promptly.
+
+When a Meridian sign-in displays a number, compare it with the number on your laptop and enter it in Authenticator. If the request does not show a matching number, or you were not signing in, select Deny. Repeated unexpected prompts may mean someone has your password; report them to the Service Desk immediately. The Service Desk will never ask you to approve a prompt just to prove your identity.
+
+MyPortal may offer one-time backup codes under Security information. Generate a set before travelling or changing phones, keep the codes in a secure place that is separate from your phone, and use each code only once when the sign-in screen offers a backup-code option. Do not put codes in email, chat, shared documents, or a ticket. If you cannot see the backup-code option, do not use codes from an old account or another service; ask the Service Desk for the approved recovery method.
+
+If your phone is lost or replaced, contact the Service Desk promptly so the old registration can be blocked and the new phone enrolled. If you still have the old phone, keep it available until the new registration has passed a test. If Authenticator is not working, check internet access, notifications, automatic date and time, and that you selected the correct Meridian account. Use an available backup method rather than repeatedly sending approval requests.
+
+If this does not resolve the issue, contact the Service Desk at helpdesk@meridian.com or ext. 4357.

@@ -1,0 +1,22 @@
+TITLE: Adding and Troubleshooting Meridian Floor Printers
+TOPIC: printer
+LAST_UPDATED: 2026-11-23
+VERSION: 1
+
+Meridian floor printers are shared through the company print server. Use the shared printer for your office floor so that the correct driver and queue are installed automatically. The print server is \\print01.corp.meridian.com. The standard shared printer names are MER-1F-PRN for the first floor, MER-2F-PRN for the second floor, and MER-3F-PRN for the third floor. Choose the printer nearest your normal work area unless your team has been assigned a different device.
+
+Add a floor printer in Windows:
+
+1. Connect your laptop to Meridian-Corp or, when working remotely, connect to Cisco Secure Client at vpn.meridian.com. Shared office printers are normally available only when your company connection can reach the print server.
+2. Open File Explorer and select the address bar. Type \\print01.corp.meridian.com and press Enter.
+3. Find the correct floor printer share: MER-1F-PRN, MER-2F-PRN, or MER-3F-PRN. Double-click the share and allow Windows to install the approved printer driver.
+4. Open Settings, select Bluetooth & devices, then Printers & scanners. Confirm the printer appears in the list. Select it and choose Set as default only if it is the printer you use most often.
+5. Print a test page or a non-confidential one-page document. Collect the pages promptly and use the printer's secure-release feature if the display asks you to release a job.
+
+To find the print queue, open Settings, choose Bluetooth & devices, then Printers & scanners. Select the relevant MER floor printer and choose Open print queue. The queue shows documents waiting to print and their current status. Check that you selected the correct floor printer before cancelling anything.
+
+If a job is stuck, open its queue, right-click only your own pending job, and choose Cancel. Wait a minute for the queue to refresh, then send the document again once. If the job remains, close the document and restart the laptop. Check the printer display for paper, tray, or jam messages; only clear a paper jam if you can do so using the normal user instructions on the printer. Do not pull hard on paper, open service panels, or cancel other employees' jobs. Do not install a driver downloaded from a printer manufacturer's website or change server settings.
+
+If the printer is offline for several people, note the floor, printer name, display message, and approximate time. If printing is urgent, use another approved floor printer and tell the Service Desk which device failed. For confidential material, collect every page immediately and dispose of misprints in a secure disposal bin rather than an ordinary wastebasket.
+
+If this does not resolve the issue, contact the Service Desk at helpdesk@meridian.com or ext. 4357.

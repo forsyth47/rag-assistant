@@ -1,0 +1,23 @@
+TITLE: Meridian IT Service Desk Ticket and Escalation Process
+TOPIC: escalation
+LAST_UPDATED: 2026-11-23
+VERSION: 1
+
+Every request for Meridian IT support should be recorded as a Service Desk ticket so that it can be assigned, tracked, and updated. Contact the Service Desk at helpdesk@meridian.com or ext. 4357. A ticket is not considered resolved until you have confirmed that the service works or the Service Desk has explained the agreed next step.
+
+When you contact the Service Desk, include enough detail for the team to reproduce the problem without asking you to repeat the basics. Provide your name, callback details, office location or remote-work status, and the asset tag printed on your laptop or device. Describe what you were trying to do, when the problem began, how many people are affected, and whether work is completely blocked or a workaround exists. Copy the exact error text and include a screenshot when it is safe to do so. Crop unrelated personal information from screenshots. Never include your password, Microsoft Authenticator approval, backup code, BitLocker recovery key, or other secret information in a ticket.
+
+Meridian uses these initial response targets:
+
+- P1 — 1 hour: a critical company service or major business operation is unavailable to many users, with no reasonable workaround.
+- P2 — 4 business hours: a significant service is unavailable to a team or several users, or a time-sensitive business task is blocked.
+- P3 — 1 business day: an individual user has a problem that affects normal work but a workaround is available.
+- P4 — 3 business days: a routine request, access question, standard software request, or low-impact issue.
+
+These are targets for the first meaningful response, not guaranteed resolution times. Response clocks are measured during published Service Desk business hours. The team may update the priority after reviewing the impact. State the business impact clearly; do not mark every request as P1.
+
+To follow up on a stalled ticket, reply to the existing ticket email or call ext. 4357. Give the ticket number, explain what has changed, and ask for a priority review if the impact has increased or the response target has passed. Keep the original ticket open and add new screenshots or error text there rather than creating several duplicate tickets. For an urgent widespread outage, call the Service Desk as well as updating the ticket.
+
+The assistant can explain published Meridian procedures, help you collect troubleshooting details, and draft a clear ticket description. It cannot access your laptop, inspect private company systems, see ticket queues, confirm an outage, reset or unlock your account, grant permissions, approve software, or override security controls. It cannot promise a ticket priority or response time. Only the Service Desk and authorized IT teams can take those actions.
+
+If this does not resolve the issue, contact the Service Desk at helpdesk@meridian.com or ext. 4357.

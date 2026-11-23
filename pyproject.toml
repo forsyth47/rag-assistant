@@ -1,0 +1,34 @@
+[project]
+name = "it-helpdesk-rag"
+version = "0.1.0"
+readme="README.md"
+description = "Meridian Engineering IT Service Desk RAG assistant (LangChain + Chroma)"
+# torch / chromadb wheels lag on the newest Python; uv will fetch a compatible one
+requires-python = ">=3.10,<3.14"
+dependencies = [
+    "langchain>=0.3",
+    "langchain-community>=0.3",
+    "langchain-chroma>=0.2",
+    "langchain-text-splitters>=0.3",
+    "langchain-huggingface>=0.1",   # maintained wrapper for sentence-transformers embeddings
+    "chromadb>=0.5",
+    "sentence-transformers>=3.0",
+    "pypdf>=5.0",
+    "streamlit>=1.38",
+    "python-dotenv>=1.0",
+]
+
+[project.optional-dependencies]
+ollama = ["langchain-ollama>=0.2"]
+openai = ["langchain-openai>=0.2"]
+
+[dependency-groups]
+dev = ["pytest>=8.0", "pytest-mock>=3.14"]
+
+[tool.uv]
+package = false          # app, not a library: uv syncs deps, no build step
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]       # makes `from src... import ...` work under pytest
+addopts = "-q"
