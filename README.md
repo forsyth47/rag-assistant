@@ -1,4 +1,4 @@
-# Meridian IT Service Desk — RAG Knowledge Assistant
+# RAG Project
 
 Answers employee IT questions **only** from the approved knowledge base (10 docs),
 with sources, abstention, follow-ups, conflict/freshness handling, and evals.
