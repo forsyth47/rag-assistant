@@ -1,0 +1,21 @@
+TITLE: New Meridian Laptop First-Time Setup Checklist
+TOPIC: laptop
+LAST_UPDATED: 2026-11-23
+VERSION: 1
+
+This checklist applies to a new or replacement Meridian company laptop. Meridian laptops are managed by IT and are expected to receive company security settings automatically. Use the laptop assigned to you; do not swap devices with a colleague or make personal administrator changes. Keep the asset tag visible and include it in any support request.
+
+First-time setup:
+
+1. Unpack the laptop, power adapter, and any supplied dock. Check the asset tag on the underside or asset label against the handover record.
+2. Connect the power adapter and start the laptop. Connect to a stable internet network. At an office, use Meridian-Guest for initial internet access if Meridian-Corp is not yet available; switch to Meridian-Corp after the company network certificate has been installed.
+3. Follow the company setup screen and sign in with your Meridian work account, using your full @meridian.com address. Do not select a personal-use setup or create a personal Microsoft account.
+4. Keep the laptop connected to power and the internet while company enrollment completes. The standard build applies the MERIDIAN domain configuration for corp.meridian.com, security policies, and required updates automatically. Do not attempt to join a different domain or remove the company management profile.
+5. When prompted, complete Microsoft Authenticator verification. Allow updates and the first policy check to finish before installing optional applications.
+6. Check that BitLocker drive encryption is enabled. On Windows, open Settings and search for Manage BitLocker, or check Device encryption under Privacy & security. Company-managed laptops should report encryption as on, with the recovery key escrowed to Meridian IT management. Do not copy the recovery key into a personal file, email, or cloud drive. If encryption is off or Windows asks you to manage the recovery key, stop and contact IT.
+7. Open Company Portal or visit the approved software catalogue at https://software.meridian.com. Install the assigned applications, including Microsoft 365 Apps, Microsoft Teams, OneDrive, Cisco Secure Client, and the approved endpoint security tools. Only install software listed in the company catalogue.
+8. Connect the dock to the laptop using its supplied USB-C or Thunderbolt cable, then attach power, keyboard, mouse, and monitors. In Windows Settings, open System and then Display to arrange screens, choose the correct resolution, and select Extend these displays if you want separate work areas.
+
+Allow required restarts to complete. Confirm that you can open Microsoft 365, connect Cisco Secure Client to vpn.meridian.com when off-site, and see Meridian-Corp in the office. Do not disable BitLocker, endpoint protection, or updates to improve performance. If your laptop did not complete enrollment, required software is missing, or a monitor is not detected after reconnecting the dock, record the asset tag and exact message before requesting help.
+
+If this does not resolve the issue, contact the Service Desk at helpdesk@meridian.com or ext. 4357.

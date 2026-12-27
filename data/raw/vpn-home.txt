@@ -1,0 +1,26 @@
+TITLE: Connecting to Meridian VPN from Home
+TOPIC: vpn
+LAST_UPDATED: 2026-11-23
+VERSION: 1
+
+Meridian employees working remotely must connect through Cisco Secure Client before opening internal company services. The approved VPN gateway is vpn.meridian.com. Use the company-managed laptop and a trusted home internet connection. Do not install a VPN client from an advertisement or use a personal VPN service as a substitute for Meridian access.
+
+Connect from home:
+
+1. Start your Meridian laptop and connect to your home Wi-Fi or wired network. Open a browser once to confirm that ordinary internet access works. Complete any home-router sign-in page before starting the VPN.
+2. Open Cisco Secure Client from the Windows Start menu. On a managed Mac, open it from Applications.
+3. In the connection field, select or enter vpn.meridian.com. Check the spelling and do not choose a similarly named public gateway.
+4. Select Connect. When prompted, enter your Meridian work email address and current password.
+5. Complete the Microsoft Authenticator request. Match any number shown on the laptop before approving it. Deny a prompt you did not initiate.
+6. Wait for Cisco Secure Client to show that the connection is established. Keep the client running while you use internal systems. Disconnect when your remote work session is finished.
+
+Common Meridian support categories and fixes:
+
+- VPN-01 — Server name cannot be found: confirm the laptop has internet access and the gateway is exactly vpn.meridian.com. Close and reopen Secure Client. If other websites also fail, fix the home connection first.
+- VPN-02 — Sign-in or MFA rejected: check that you are using your current password, that the account is not locked, and that Authenticator is registered to the correct work account. Do not keep guessing passwords.
+- VPN-03 — Certificate or security warning: check that Windows or macOS date and time are correct, then restart the managed laptop. Do not bypass a certificate warning or accept an unfamiliar certificate.
+- VPN-04 — Connection timed out: restart the home router if other devices also have trouble, move closer to the access point, and try again. If the connection drops repeatedly, record the time and exact message.
+
+The VPN-01 through VPN-04 labels are Meridian help-desk categories, not Cisco error numbers. Cisco Secure Client wording can vary by version. Take a screenshot of the complete message, including any numeric code, and include it in your ticket. Never share your password, MFA approval, or backup code. If the client is missing, will not update, or asks for administrator credentials, do not download a replacement or change security settings yourself.
+
+If this does not resolve the issue, contact the Service Desk at helpdesk@meridian.com or ext. 4357.

@@ -1,0 +1,22 @@
+TITLE: Meridian Mobile Email Setup and Management
+TOPIC: email
+LAST_UPDATED: 2026-11-23
+VERSION: 1
+
+Meridian company email is provided through Microsoft 365. On phones and tablets, use the Microsoft Outlook app rather than adding the work mailbox to an unapproved mail application. Your work address ends in @meridian.com. Keep the app updated and protect the phone with a screen lock.
+
+Set up Outlook on a mobile device:
+
+1. Install Microsoft Outlook from the official Apple App Store or Google Play Store. Confirm the publisher is Microsoft Corporation.
+2. Open Outlook and choose Add Account. Enter your full Meridian work email address and continue.
+3. Sign in with your current company password. Complete the Microsoft Authenticator check and approve only the request you started.
+4. Follow any company device-registration or security prompts shown during setup. Do not remove a required work profile or disable the phone's screen lock.
+5. Wait for the inbox and calendar to load. Send a short test message to your own Meridian address if you need to confirm that sending and receiving both work.
+
+For a shared mailbox, your manager must approve access and provide the mailbox address. Submit a Service Desk request with the manager's approval and the business reason. After permissions are added, open Outlook, tap the account or profile icon, and choose Add Shared Mailbox. Select your Meridian account and enter the shared mailbox address. In some cases, access can take up to an hour to appear. A shared mailbox is not a separate personal account; do not share its contents with people who have not been granted access.
+
+If Outlook reports that the mailbox is full, remove unnecessary large messages and attachments, then empty Deleted Items and Junk Email. Check Sent Items for large attachments as well. Move business records only to approved Meridian storage and follow the company retention rules; do not permanently delete records that must be kept. Do not create personal archive files or forward company mail to a private account to make space. If you need to retain important mail, ask the Service Desk about approved mailbox archiving.
+
+To set an out-of-office reply, open Outlook settings, choose Automatic Replies, turn the feature on, and set the start and end dates. Write a brief message with the return date and an alternate team contact when appropriate. Avoid including sensitive details, personal travel information, or information about other employees. Set separate internal and external messages when available, review the wording, and save the change. Turn off the reply when you return if an end date was not set.
+
+If this does not resolve the issue, contact the Service Desk at helpdesk@meridian.com or ext. 4357.

@@ -1,0 +1,27 @@
+TITLE: Connecting to Meridian Office Wi-Fi
+TOPIC: wifi
+LAST_UPDATED: 2026-11-23
+VERSION: 1
+
+Meridian offices provide two wireless networks. Meridian-Corp is the secure network for company-managed laptops and approved company devices. It uses a device certificate installed by Meridian IT; employees should not be asked to type a shared Wi-Fi password. Meridian-Guest is for visitors and temporary internet access. It does not provide the same access to internal company systems as Meridian-Corp.
+
+Connect a managed Windows laptop to Meridian-Corp:
+
+1. Turn off Airplane mode and make sure Wi-Fi is enabled.
+2. Select the network icon near the Windows clock and open the list of available networks.
+3. Choose Meridian-Corp and select Connect. On a properly managed laptop, the company certificate and network settings are applied automatically.
+4. Wait for Windows to show Connected. Open a company website or Microsoft 365 to confirm access.
+
+Connect a managed Mac:
+
+1. Select the Wi-Fi icon in the menu bar and make sure Wi-Fi is on.
+2. Choose Meridian-Corp from the network list. Company-managed Macs receive the required certificate and settings from Meridian IT.
+3. Follow any normal company sign-in prompt and wait for the connection to complete.
+
+If a device displays an unexpected certificate warning, asks you to install a certificate from an unknown source, or asks you to accept an unfamiliar identity, cancel the connection. Do not disable certificate checking or use settings supplied by another employee. Contact the Service Desk to verify the device certificate.
+
+Use Meridian-Guest when a visitor needs internet access or when IT has specifically directed you to use it during initial setup. Select Meridian-Guest, open a browser, and complete the guest access page if one appears. Do not share guest access details outside the office, and do not use the guest network for confidential work or to reach internal-only systems. Visitors should use their own approved devices and follow the on-screen conditions.
+
+If Meridian-Corp does not appear, first check that you are in a company office and that Wi-Fi is enabled. Restart Wi-Fi, move closer to an office access point, and restart the laptop if necessary. If Windows or macOS repeatedly asks for credentials, the device certificate may be missing or expired. Do not repeatedly delete managed network profiles or attempt manual certificate installation. If only one floor or meeting room is affected, include the room name in your report so IT can check the access point. If other employees are also disconnected, report the wider impact promptly.
+
+If this does not resolve the issue, contact the Service Desk at helpdesk@meridian.com or ext. 4357.

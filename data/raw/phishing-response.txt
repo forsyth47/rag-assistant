@@ -1,0 +1,21 @@
+TITLE: Mandatory Phishing Reporting and Response Policy
+TOPIC: security
+LAST_UPDATED: 2026-09-15
+VERSION: 3
+
+This document states a mandatory Meridian security policy. It applies to every employee, contractor, and temporary worker who receives a suspicious email in a Meridian mailbox. Phishing reports are time-critical: report a suspected message as soon as you notice it. Early reporting gives the security team a chance to block similar messages and reduce the risk to other employees.
+
+You must not click links, open attachments, scan QR codes, reply to the sender, enter a password, or approve an unexpected Microsoft Authenticator request in a suspicious message. Do not forward the email to colleagues, your manager, a team chat, or a distribution list to ask whether it is genuine. Forwarding it internally can expose more people to the same threat. Do not call a phone number or use contact details supplied in the suspicious message.
+
+Required reporting action:
+
+1. In Outlook, select the suspicious email and use the Report Phishing button on the Outlook toolbar or ribbon. Follow the confirmation prompt. This is the preferred reporting method because it sends the message to the appropriate review process.
+2. If the Report Phishing button is not available, forward the suspicious email to security@meridian.com as soon as possible. Do not forward it to colleagues. Include a brief note saying that you suspect phishing; do not click or test any links in the message.
+3. After reporting it by one of these methods, delete the message from your Inbox and remove it from Deleted Items if your Outlook process leaves a copy there. Do not keep a copy in a shared folder or personal mailbox.
+4. If you already clicked a link, opened an attachment, entered your password, provided a verification code, or approved an unexpected sign-in, contact the Service Desk immediately at helpdesk@meridian.com or ext. 4357. Tell them what happened and when. Do not wait for a reply from the sender or for the security team to contact you.
+
+This reporting requirement is mandatory, not optional advice. Do not delay reporting while trying to prove that a message is malicious. A message that appears to come from a senior leader, supplier, colleague, Microsoft, a delivery company, or a bank must still be reported when it is unexpected or asks you to take an unusual action. The display name and logo alone do not prove that the sender is genuine. When uncertain, report first and let the security team assess it.
+
+Managers must not ask employees to circulate suspicious messages for group review. Security staff will investigate and provide follow-up instructions through approved Meridian channels. Do not post message screenshots or personal information from the email in public chat spaces.
+
+If this does not resolve the issue, contact the Service Desk at helpdesk@meridian.com or ext. 4357.
